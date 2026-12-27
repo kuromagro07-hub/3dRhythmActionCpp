@@ -1,0 +1,240 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="Component">
+      <UniqueIdentifier>{fc31bd7f-0bab-4852-bb6c-a69a2b08ce54}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="GameObject">
+      <UniqueIdentifier>{3983dce8-38ed-4e48-aba4-65a64124127d}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Scene">
+      <UniqueIdentifier>{c2b9c0ec-6c84-469c-adb4-18a81b70e975}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Shader">
+      <UniqueIdentifier>{66746de4-4a83-4d7a-8d01-44b38f67d8e9}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="System">
+      <UniqueIdentifier>{1db1bcb8-72ec-4639-a880-01293c52a053}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Component\cpp">
+      <UniqueIdentifier>{9e8e1b87-47a8-47b8-b997-ee223aa356ae}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Component\h">
+      <UniqueIdentifier>{6eefabe5-cbe6-401d-b91b-d5ecdf0ebc6e}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="GameObject\cpp">
+      <UniqueIdentifier>{d1825429-fab7-4a04-807d-a06f19026bbd}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="GameObject\h">
+      <UniqueIdentifier>{d9cc99ca-4430-4df5-a16b-e5e5dbc02897}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Scene\cpp">
+      <UniqueIdentifier>{8c728459-4e17-4dad-8b77-7eb2ebbc28d7}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Scene\h">
+      <UniqueIdentifier>{f26775f7-027c-4b0a-8be2-9047a43e7532}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Shader\PixelShader">
+      <UniqueIdentifier>{499a6c24-daea-4916-b367-dab6174a0b97}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Shader\VertexShader">
+      <UniqueIdentifier>{df1b915e-dd8b-4960-adfc-e4ff6c89d000}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="System\cpp">
+      <UniqueIdentifier>{ddec8840-0ec7-46f3-bb93-383d7c38c8de}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="System\h">
+      <UniqueIdentifier>{bb997a76-7afd-41e5-a69c-3d356c12845b}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="component.h">
+      <Filter>Component\h</Filter>
+    </ClInclude>
+    <ClInclude Include="cube.h">
+      <Filter>Component\h</Filter>
+    </ClInclude>
+    <ClInclude Include="shader.h">
+      <Filter>Component\h</Filter>
+    </ClInclude>
+    <ClInclude Include="sprite.h">
+      <Filter>Component\h</Filter>
+    </ClInclude>
+    <ClInclude Include="camera.h">
+      <Filter>GameObject\h</Filter>
+    </ClInclude>
+    <ClInclude Include="field.h">
+      <Filter>GameObject\h</Filter>
+    </ClInclude>
+    <ClInclude Include="gameObject.h">
+      <Filter>GameObject\h</Filter>
+    </ClInclude>
+    <ClInclude Include="player.h">
+      <Filter>GameObject\h</Filter>
+    </ClInclude>
+    <ClInclude Include="polygon2D.h">
+      <Filter>GameObject\h</Filter>
+    </ClInclude>
+    <ClInclude Include="game.h">
+      <Filter>Scene\h</Filter>
+    </ClInclude>
+    <ClInclude Include="scene.h">
+      <Filter>Scene\h</Filter>
+    </ClInclude>
+    <ClInclude Include="CreateTexture.h">
+      <Filter>System\h</Filter>
+    </ClInclude>
+    <ClInclude Include="input.h">
+      <Filter>System\h</Filter>
+    </ClInclude>
+    <ClInclude Include="main.h">
+      <Filter>System\h</Filter>
+    </ClInclude>
+    <ClInclude Include="manager.h">
+      <Filter>System\h</Filter>
+    </ClInclude>
+    <ClInclude Include="renderer.h">
+      <Filter>System\h</Filter>
+    </ClInclude>
+    <ClInclude Include="Sky.h">
+      <Filter>GameObject\h</Filter>
+    </ClInclude>
+    <ClInclude Include="modelRenderer.h">
+      <Filter>Component\h</Filter>
+    </ClInclude>
+    <ClInclude Include="Enemy.h">
+      <Filter>GameObject\h</Filter>
+    </ClInclude>
+    <ClInclude Include="Bullet.h">
+      <Filter>GameObject\h</Filter>
+    </ClInclude>
+    <ClInclude Include="Explosion.h">
+      <Filter>GameObject\h</Filter>
+    </ClInclude>
+    <ClInclude Include="Box.h">
+      <Filter>GameObject\h</Filter>
+    </ClInclude>
+    <ClInclude Include="Cylinder.h">
+      <Filter>GameObject\h</Filter>
+    </ClInclude>
+    <ClInclude Include="Goal.h">
+      <Filter>GameObject\h</Filter>
+    </ClInclude>
+    <ClInclude Include="title.h">
+      <Filter>GameObject\h</Filter>
+    </ClInclude>
+    <ClInclude Include="result.h">
+      <Filter>GameObject\h</Filter>
+    </ClInclude>
+    <ClInclude Include="transition.h" />
+    <ClInclude Include="audio.h" />
+    <ClInclude Include="score.h" />
+    <ClInclude Include="shadow.h">
+      <Filter>Component\h</Filter>
+    </ClInclude>
+    <ClInclude Include="animationModel.h" />
+    <ClInclude Include="meshField.h" />
+    <ClInclude Include="tank.h">
+      <Filter>GameObject\h</Filter>
+    </ClInclude>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="cube.cpp">
+      <Filter>Component\cpp</Filter>
+    </ClCompile>
+    <ClCompile Include="shader.cpp">
+      <Filter>Component\cpp</Filter>
+    </ClCompile>
+    <ClCompile Include="sprite.cpp">
+      <Filter>Component\cpp</Filter>
+    </ClCompile>
+    <ClCompile Include="camera.cpp">
+      <Filter>GameObject\cpp</Filter>
+    </ClCompile>
+    <ClCompile Include="field.cpp">
+      <Filter>GameObject\cpp</Filter>
+    </ClCompile>
+    <ClCompile Include="player.cpp">
+      <Filter>GameObject\cpp</Filter>
+    </ClCompile>
+    <ClCompile Include="polygon2D.cpp">
+      <Filter>GameObject\cpp</Filter>
+    </ClCompile>
+    <ClCompile Include="game.cpp">
+      <Filter>Scene\cpp</Filter>
+    </ClCompile>
+    <ClCompile Include="CreateTexture.cpp">
+      <Filter>System\cpp</Filter>
+    </ClCompile>
+    <ClCompile Include="input.cpp">
+      <Filter>System\cpp</Filter>
+    </ClCompile>
+    <ClCompile Include="main.cpp">
+      <Filter>System\cpp</Filter>
+    </ClCompile>
+    <ClCompile Include="manager.cpp">
+      <Filter>System\cpp</Filter>
+    </ClCompile>
+    <ClCompile Include="renderer.cpp">
+      <Filter>System\cpp</Filter>
+    </ClCompile>
+    <ClCompile Include="Sky.cpp">
+      <Filter>GameObject\cpp</Filter>
+    </ClCompile>
+    <ClCompile Include="modelRenderer.cpp">
+      <Filter>Component\cpp</Filter>
+    </ClCompile>
+    <ClCompile Include="Enemy.cpp">
+      <Filter>GameObject\cpp</Filter>
+    </ClCompile>
+    <ClCompile Include="Bullet.cpp">
+      <Filter>GameObject\cpp</Filter>
+    </ClCompile>
+    <ClCompile Include="Explosion.cpp">
+      <Filter>GameObject\cpp</Filter>
+    </ClCompile>
+    <ClCompile Include="Box.cpp">
+      <Filter>GameObject\cpp</Filter>
+    </ClCompile>
+    <ClCompile Include="Cylinder.cpp">
+      <Filter>GameObject\cpp</Filter>
+    </ClCompile>
+    <ClCompile Include="Goal.cpp">
+      <Filter>GameObject\cpp</Filter>
+    </ClCompile>
+    <ClCompile Include="result.cpp">
+      <Filter>GameObject\cpp</Filter>
+    </ClCompile>
+    <ClCompile Include="title.cpp">
+      <Filter>GameObject\cpp</Filter>
+    </ClCompile>
+    <ClCompile Include="transition.cpp" />
+    <ClCompile Include="audio.cpp" />
+    <ClCompile Include="score.cpp" />
+    <ClCompile Include="shadow.cpp">
+      <Filter>Component\cpp</Filter>
+    </ClCompile>
+    <ClCompile Include="animationModel.cpp" />
+    <ClCompile Include="meshField.cpp" />
+    <ClCompile Include="tank.cpp">
+      <Filter>GameObject\cpp</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <FxCompile Include="common.hlsl">
+      <Filter>Shader</Filter>
+    </FxCompile>
+    <FxCompile Include="unlitTexturePS.hlsl">
+      <Filter>Shader\PixelShader</Filter>
+    </FxCompile>
+    <FxCompile Include="unlitTextureVS.hlsl">
+      <Filter>Shader\VertexShader</Filter>
+    </FxCompile>
+    <FxCompile Include="vertexLightingPS.hlsl">
+      <Filter>Shader\PixelShader</Filter>
+    </FxCompile>
+    <FxCompile Include="vertexLightingVS.hlsl">
+      <Filter>Shader\VertexShader</Filter>
+    </FxCompile>
+  </ItemGroup>
+</Project>
